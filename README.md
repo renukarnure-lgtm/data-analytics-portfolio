@@ -11,7 +11,9 @@ I am an aspiring Data Analyst with 7+ years of professional experience in Sales 
 - Python Fundamentals
 
 ## Projects
-Sales-Performance-Dashboard.png
+1. [Financial Sales Dashboard](Financial-Sales-Dashboard.md)
+2. [Sales Performance Analysis Dashboard](Sales-Performance-Analysis.md)
+3. [Netflix Data Analysis](Netflix-Data-Analysis.md)
 
 ## Career Interests
 Data Analyst | Business Analyst | MIS Analyst | Reporting Analyst
