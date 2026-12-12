@@ -11,7 +11,7 @@ I am an aspiring Data Analyst with 7+ years of professional experience in Sales 
 - Python Fundamentals
 
 ## Projects
-My Data Analytics projects will be added here.
+Sales-Performance-Dashboard.png
 
 ## Career Interests
 Data Analyst | Business Analyst | MIS Analyst | Reporting Analyst
